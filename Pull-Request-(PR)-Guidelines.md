@@ -13,4 +13,4 @@
 - Unit Test/ Test Cases should be detailed, fast and relevant
 - PR should be reviewed by minimum 2 members
 
-Once all these points are matching 100% then only PR will be merged to MASTER and LIVE
+_**Once all these points are matching 100% then only PR will be merged to MASTER and LIVE**_
