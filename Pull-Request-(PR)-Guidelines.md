@@ -1,4 +1,4 @@
-Every PR has to follow these guidelines unless any of the steps does not apply to the commit.
+### Every PR has to follow these guidelines unless any of the steps do not apply to the commit.
 
 - PR should have brief details about Story/Task and JIRA link of the story
 - Code climate stats 
